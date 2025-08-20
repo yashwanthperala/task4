@@ -1,0 +1,179 @@
+/* ===== BASIC STYLES ===== */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background: #f3f5f7;
+    scroll-behavior: smooth;
+}
+
+/* ===== HEADER ===== */
+header {
+    background: linear-gradient(90deg, #00796B, #00b894);
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+header .logo {
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* ===== HERO ===== */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #00b894, #00796B);
+    color: white;
+}
+.hero .btn {
+    background: white;
+    color: #00796B;
+}
+
+/* ===== SECTIONS ===== */
+.card {
+    background: white;
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 900px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* ===== BUTTONS ===== */
+.btn {
+    display: inline-block;
+    padding: 10px 18px;
+    border: none;
+    background: #00796B;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    text-decoration: none;
+}
+.btn:hover {
+    background: #004d40;
+}
+
+/* ===== PROJECTS ===== */
+.projects {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+.project-card {
+    flex: 1 1 200px;
+    padding: 15px;
+    background: #e0f2f1;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+    transition: transform 0.3s;
+}
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+/* ===== FORM ===== */
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+form button {
+    margin-top: 10px;
+}
+
+/* ===== TO-DO LIST ===== */
+.todo-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#todo-list {
+    list-style: none;
+    padding: 0;
+}
+#todo-list li {
+    background: #f1f1f1;
+    padding: 8px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+}
+#todo-list button {
+    background: red;
+    color: white;
+    border: none;
+    padding: 4px 8px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+/* ===== PRODUCTS ===== */
+.filters {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+.product-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+.product {
+    background: #fafafa;
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    transition: 0.3s;
+}
+.product:hover {
+    transform: scale(1.03);
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #00796B;
+    color: white;
+    margin-top: 20px;
+}
+
+/* ===== ANIMATIONS ===== */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: 0.8s ease-in-out;
+}
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+    nav a {
+        display: block;
+        margin: 5px 0;
+    }
+}
